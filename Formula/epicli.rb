@@ -1,8 +1,8 @@
 class Epicli < Formula
   desc "One-command shell setup: tools, shortcuts and prompt"
   homepage "https://github.com/mainstreamer/config"
-  url "https://github.com/mainstreamer/config/releases/download/v5.0.0/epicli-5.0.0.tar.gz"
-  sha256 "8c9d13ffd02a9626ed2c5840dd91df4c878f600a188ddf8a927e85d53de71f95"
+  url "https://github.com/mainstreamer/config/releases/download/v5.1.0/epicli-5.1.0.tar.gz"
+  sha256 "d45f3193cb2a972e1d8689f1305449c08fb3505e89b8be1b62307a8a96c4d3b6"
   license "MIT"
 
   def install
