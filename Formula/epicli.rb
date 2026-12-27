@@ -1,8 +1,8 @@
 class Epicli < Formula
-  desc "Shell environment manager — shortcuts, configs, and dev tools"
+  desc "One-command shell setup: tools, shortcuts and prompt"
   homepage "https://github.com/mainstreamer/config"
-  url "https://github.com/mainstreamer/config/releases/download/v4.0.0/epicli-4.0.0.tar.gz"
-  sha256 "c5260850a53fb350a2e1f8078927e17eb507edfa43660d57509fcb695cec193c"
+  url "https://github.com/mainstreamer/config/releases/download/v5.0.0/epicli-5.0.0.tar.gz"
+  sha256 "8c9d13ffd02a9626ed2c5840dd91df4c878f600a188ddf8a927e85d53de71f95"
   license "MIT"
 
   def install
@@ -10,14 +10,13 @@ class Epicli < Formula
     (bin/"epicli").write <<~EOS
       #!/usr/bin/env bash
       export EPICLI_HOMEBREW=1
-      export DOTFILES_TARGET="#{libexec}"
-      exec bash "#{libexec}/install.sh" "$@"
+      exec bash "#{libexec}/epicli" "$@"
     EOS
   end
 
   def caveats
     <<~EOS
-      Run 'epicli' to complete setup (install deps, create symlinks).
+      Run 'epicli' to complete setup (installs tools and shell config).
       Run 'epicli help' for available commands.
     EOS
   end
